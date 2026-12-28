@@ -1,10 +1,13 @@
 {
- "atualizadoEm": "2026-12-28T22:50:31.830Z",
+ "atualizadoEm": "2026-12-28T23:11:58.410Z",
  "clube": {
   "id": 1361,
   "nome": "Oztra",
   "sigla": "OZT",
-  "escudo": "/api/escudos/1361-mxdhx3zycb524e.webp"
+  "escudo": "/api/escudos/1361-mxdhx3zycb524e.webp",
+  "cor": "#c8102e",
+  "cor2": "#111111",
+  "desenho": null
  },
  "divisao": "Série F5",
  "tabela": [
@@ -14,6 +17,9 @@
    "nome": "Dracena FC",
    "sigla": "DRA",
    "escudo": null,
+   "cor": "#f0c23a",
+   "cor2": "#0f6b3a",
+   "desenho": null,
    "p": 49,
    "j": 21,
    "v": 14,
@@ -30,6 +36,9 @@
    "nome": "Cabalion Fc",
    "sigla": "CBL",
    "escudo": "/api/escudos/1363-mxmfihcj7196df.webp",
+   "cor": "#e8702a",
+   "cor2": "#c8102e",
+   "desenho": null,
    "p": 46,
    "j": 21,
    "v": 14,
@@ -46,6 +55,9 @@
    "nome": "Oztra",
    "sigla": "OZT",
    "escudo": "/api/escudos/1361-mxdhx3zycb524e.webp",
+   "cor": "#c8102e",
+   "cor2": "#111111",
+   "desenho": null,
    "p": 42,
    "j": 21,
    "v": 13,
@@ -62,6 +74,9 @@
    "nome": "Remanescente",
    "sigla": "REM",
    "escudo": "/api/escudos/1355-my0b6umv59be7e.webp",
+   "cor": "#f0c23a",
+   "cor2": "#c8102e",
+   "desenho": null,
    "p": 41,
    "j": 21,
    "v": 13,
@@ -78,6 +93,9 @@
    "nome": "Carvoeiros Da Alfandega",
    "sigla": "CDA",
    "escudo": null,
+   "cor": "#111111",
+   "cor2": "#8a8d91",
+   "desenho": null,
    "p": 39,
    "j": 21,
    "v": 12,
@@ -94,6 +112,9 @@
    "nome": "Nautico Falange",
    "sigla": "NAU",
    "escudo": null,
+   "cor": "#c8102e",
+   "cor2": "#ffffff",
+   "desenho": null,
    "p": 38,
    "j": 21,
    "v": 11,
@@ -110,6 +131,24 @@
    "nome": "Debo$h F.C",
    "sigla": "DBS",
    "escudo": null,
+   "cor": "#111111",
+   "cor2": "#ffffff",
+   "desenho": {
+    "cor1": "#ffffff",
+    "cor2": "#1d3478",
+    "faixa": "",
+    "forma": "hexagono",
+    "texto": "DBS",
+    "padrao": "listras-v",
+    "mascote": "coroa",
+    "contorno": "#1d3478",
+    "corFaixa": "#0b0f0d",
+    "corTexto": "#f0c23a",
+    "estrelas": 0,
+    "corMascote": "#f0c23a",
+    "tamanhoTexto": 1,
+    "corTextoFaixa": "#ffffff"
+   },
    "p": 33,
    "j": 21,
    "v": 10,
@@ -126,6 +165,24 @@
    "nome": "Leiteiros FC",
    "sigla": "LEI",
    "escudo": null,
+   "cor": "#ffffff",
+   "cor2": "#c8102e",
+   "desenho": {
+    "cor1": "#ffffff",
+    "cor2": "#c8102e",
+    "faixa": "",
+    "forma": "hexagono",
+    "texto": "LEI",
+    "padrao": "liso",
+    "mascote": "estrela",
+    "contorno": "#0b0f0d",
+    "corFaixa": "#0b0f0d",
+    "corTexto": "#111111",
+    "estrelas": 0,
+    "corMascote": "#c8102e",
+    "tamanhoTexto": 1,
+    "corTextoFaixa": "#ffffff"
+   },
    "p": 33,
    "j": 21,
    "v": 10,
@@ -142,6 +199,9 @@
    "nome": "Atr Club",
    "sigla": "ATR",
    "escudo": null,
+   "cor": "#1d3478",
+   "cor2": "#ffffff",
+   "desenho": null,
    "p": 32,
    "j": 21,
    "v": 10,
@@ -158,6 +218,9 @@
    "nome": "Yunost Soyuz FC",
    "sigla": "YSF",
    "escudo": null,
+   "cor": "#c8102e",
+   "cor2": "#ffffff",
+   "desenho": null,
    "p": 30,
    "j": 21,
    "v": 9,
@@ -174,6 +237,9 @@
    "nome": "SPEK FC",
    "sigla": "SPK",
    "escudo": null,
+   "cor": "#6b3fa0",
+   "cor2": "#111111",
+   "desenho": null,
    "p": 29,
    "j": 21,
    "v": 9,
@@ -190,6 +256,9 @@
    "nome": "Macapá FC",
    "sigla": "MCP",
    "escudo": null,
+   "cor": "#7a1f2b",
+   "cor2": "#8a8d91",
+   "desenho": null,
    "p": 25,
    "j": 21,
    "v": 6,
@@ -206,6 +275,9 @@
    "nome": "Brazucas FC",
    "sigla": "BRA",
    "escudo": null,
+   "cor": "#0f6b3a",
+   "cor2": "#f0c23a",
+   "desenho": null,
    "p": 23,
    "j": 21,
    "v": 6,
@@ -222,6 +294,9 @@
    "nome": "Juseiros do Pará",
    "sigla": "JDP",
    "escudo": null,
+   "cor": "#1d3478",
+   "cor2": "#ffffff",
+   "desenho": null,
    "p": 22,
    "j": 21,
    "v": 5,
@@ -238,6 +313,9 @@
    "nome": "Náutico Futebol Clube",
    "sigla": "NFC",
    "escudo": null,
+   "cor": "#5ba3dc",
+   "cor2": "#ffffff",
+   "desenho": null,
    "p": 22,
    "j": 21,
    "v": 5,
@@ -254,6 +332,9 @@
    "nome": "Larpers",
    "sigla": "LAR",
    "escudo": null,
+   "cor": "#c51bb4",
+   "cor2": "#ffffff",
+   "desenho": null,
    "p": 20,
    "j": 21,
    "v": 5,
@@ -270,6 +351,24 @@
    "nome": "Cadona FC",
    "sigla": "CDN",
    "escudo": "/api/escudos/1354-mxdvcrak29c8ab.webp",
+   "cor": "#111111",
+   "cor2": "#0033ff",
+   "desenho": {
+    "cor1": "#111111",
+    "cor2": "#0033ff",
+    "faixa": "FBPA",
+    "forma": "distintivo",
+    "texto": "CDN",
+    "padrao": "faixa",
+    "mascote": "nenhum",
+    "contorno": "#111111",
+    "corFaixa": "#0b0f0d",
+    "corTexto": "#ffffff",
+    "estrelas": 0,
+    "corMascote": "#0033ff",
+    "tamanhoTexto": 0.85,
+    "corTextoFaixa": "#ffffff"
+   },
    "p": 19,
    "j": 21,
    "v": 5,
@@ -286,6 +385,9 @@
    "nome": "Timbativel",
    "sigla": "CNC",
    "escudo": null,
+   "cor": "#c8102e",
+   "cor2": "#ffffff",
+   "desenho": null,
    "p": 16,
    "j": 21,
    "v": 4,
@@ -302,6 +404,9 @@
    "nome": "ETR FC",
    "sigla": "ETR",
    "escudo": null,
+   "cor": "#0000ff",
+   "cor2": "#ffffff",
+   "desenho": null,
    "p": 14,
    "j": 21,
    "v": 3,
@@ -318,6 +423,9 @@
    "nome": "Neo yokohama",
    "sigla": "NYK",
    "escudo": null,
+   "cor": "#111111",
+   "cor2": "#c8102e",
+   "desenho": null,
    "p": 13,
    "j": 21,
    "v": 2,
@@ -341,7 +449,25 @@
     "id": 1354,
     "nome": "Cadona FC",
     "sigla": "CDN",
-    "escudo": "/api/escudos/1354-mxdvcrak29c8ab.webp"
+    "escudo": "/api/escudos/1354-mxdvcrak29c8ab.webp",
+    "cor": "#111111",
+    "cor2": "#0033ff",
+    "desenho": {
+     "cor1": "#111111",
+     "cor2": "#0033ff",
+     "faixa": "FBPA",
+     "forma": "distintivo",
+     "texto": "CDN",
+     "padrao": "faixa",
+     "mascote": "nenhum",
+     "contorno": "#111111",
+     "corFaixa": "#0b0f0d",
+     "corTexto": "#ffffff",
+     "estrelas": 0,
+     "corMascote": "#0033ff",
+     "tamanhoTexto": 0.85,
+     "corTextoFaixa": "#ffffff"
+    }
    },
    "placar": [
     5,
@@ -361,7 +487,10 @@
     "id": 1356,
     "nome": "Juseiros do Pará",
     "sigla": "JDP",
-    "escudo": null
+    "escudo": null,
+    "cor": "#1d3478",
+    "cor2": "#ffffff",
+    "desenho": null
    },
    "placar": [
     3,
@@ -381,7 +510,10 @@
     "id": 1358,
     "nome": "Carvoeiros Da Alfandega",
     "sigla": "CDA",
-    "escudo": null
+    "escudo": null,
+    "cor": "#111111",
+    "cor2": "#8a8d91",
+    "desenho": null
    },
    "placar": [
     7,
@@ -401,7 +533,10 @@
     "id": 1360,
     "nome": "Larpers",
     "sigla": "LAR",
-    "escudo": null
+    "escudo": null,
+    "cor": "#c51bb4",
+    "cor2": "#ffffff",
+    "desenho": null
    },
    "placar": [
     3,
@@ -421,7 +556,10 @@
     "id": 1362,
     "nome": "ETR FC",
     "sigla": "ETR",
-    "escudo": null
+    "escudo": null,
+    "cor": "#0000ff",
+    "cor2": "#ffffff",
+    "desenho": null
    },
    "placar": [
     8,
@@ -443,7 +581,10 @@
     "id": 1352,
     "nome": "SPEK FC",
     "sigla": "SPK",
-    "escudo": null
+    "escudo": null,
+    "cor": "#6b3fa0",
+    "cor2": "#111111",
+    "desenho": null
    }
   },
   {
@@ -457,7 +598,10 @@
     "id": 1368,
     "nome": "Timbativel",
     "sigla": "CNC",
-    "escudo": null
+    "escudo": null,
+    "cor": "#c8102e",
+    "cor2": "#ffffff",
+    "desenho": null
    }
   },
   {
@@ -471,7 +615,25 @@
     "id": 1367,
     "nome": "Debo$h F.C",
     "sigla": "DBS",
-    "escudo": null
+    "escudo": null,
+    "cor": "#111111",
+    "cor2": "#ffffff",
+    "desenho": {
+     "cor1": "#ffffff",
+     "cor2": "#1d3478",
+     "faixa": "",
+     "forma": "hexagono",
+     "texto": "DBS",
+     "padrao": "listras-v",
+     "mascote": "coroa",
+     "contorno": "#1d3478",
+     "corFaixa": "#0b0f0d",
+     "corTexto": "#f0c23a",
+     "estrelas": 0,
+     "corMascote": "#f0c23a",
+     "tamanhoTexto": 1,
+     "corTextoFaixa": "#ffffff"
+    }
    }
   },
   {
@@ -485,7 +647,10 @@
     "id": 1365,
     "nome": "Nautico Falange",
     "sigla": "NAU",
-    "escudo": null
+    "escudo": null,
+    "cor": "#c8102e",
+    "cor2": "#ffffff",
+    "desenho": null
    }
   },
   {
@@ -499,7 +664,10 @@
     "id": 1363,
     "nome": "Cabalion Fc",
     "sigla": "CBL",
-    "escudo": "/api/escudos/1363-mxmfihcj7196df.webp"
+    "escudo": "/api/escudos/1363-mxmfihcj7196df.webp",
+    "cor": "#e8702a",
+    "cor2": "#c8102e",
+    "desenho": null
    }
   }
  ]
