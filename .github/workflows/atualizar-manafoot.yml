@@ -28,7 +28,7 @@ jobs:
             if (!r.ok) throw new Error(c + ' respondeu ' + r.status);
             return r.json();
           }
-          const time = c => ({ id: c.id, nome: c.nome, sigla: c.sigla, escudo: c.escudoUrl || null });
+          const time = c => ({ id: c.id, nome: c.nome, sigla: c.sigla, escudo: c.escudoUrl || null, cor: c.cor, cor2: c.cor2, desenho: c.escudo || null });
 
           const c = await get('/clubes/' + ID);
           const nivel = c.agora.nivel;
