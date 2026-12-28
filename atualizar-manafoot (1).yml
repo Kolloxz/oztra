@@ -1,0 +1,86 @@
+# Coloque em: .github/workflows/atualizar-manafoot.yml
+name: Atualizar ManaFoot
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'          # de hora em hora
+    - cron: '*/15 23,0,1 * * *'   # na janela das rodadas (20h–23h de Brasília)
+permissions:
+  contents: write
+concurrency:
+  group: manafoot
+jobs:
+  atualizar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Buscar dados
+        run: |
+          cat > /tmp/buscar.mjs <<'JS'
+          import fs from 'node:fs';
+          const ID = 1361, API = 'https://manafoot.com.br/api';
+          async function get(c) {
+            const r = await fetch(API + c, { headers: { 'User-Agent': 'site-oztra (kolloxz.github.io/oztra)' }, signal: AbortSignal.timeout(30000) });
+            if (!r.ok) throw new Error(c + ' respondeu ' + r.status);
+            return r.json();
+          }
+          const time = c => ({ id: c.id, nome: c.nome, sigla: c.sigla, escudo: c.escudoUrl || null, cor: c.cor, cor2: c.cor2, desenho: c.escudo || null });
+
+          const c = await get('/clubes/' + ID);
+          const nivel = c.agora.nivel;
+          const div = (await get('/liga')).divisoes.find(d => d.nivel === nivel);
+          if (!div?.linhas?.length) throw new Error('divisão não encontrada');
+
+          const jogos = new Map();
+          const p = c.proximo;
+          if (p) jogos.set(p.id, { id: p.id, apito: p.apito, competicao: p.competicao, detalhe: p.detalhe,
+            emCasa: p.emCasa, neutro: !!p.neutro, adversario: time(p.adversario) });
+          try {
+            const atual = await get('/liga/rodadas?nivel=' + nivel);
+            const rodadas = [atual];
+            for (let n = atual.rodada + 1; n <= Math.min(atual.total, atual.rodada + 5); n++)
+              rodadas.push(await get(`/liga/rodadas?nivel=${nivel}&rodada=${n}`));
+            for (const j of rodadas.flatMap(r => r.jogos)) {
+              if (j.situacao === 'encerrado' || (j.casa.id !== ID && j.fora.id !== ID)) continue;
+              const emCasa = j.casa.id === ID;
+              jogos.set(j.id, { id: j.id, apito: j.apito, competicao: div.nome, detalhe: 'Rodada ' + j.rodada,
+                emCasa, neutro: false, adversario: time(emCasa ? j.fora : j.casa) });
+            }
+          } catch (e) { console.log('Calendário incompleto:', e.message); }
+
+          const encerrados = (c.forma || []).map(f => ({ id: f.id, apito: f.apito, competicao: f.competicao,
+            detalhe: f.detalhe, emCasa: f.emCasa, neutro: f.neutro, adversario: time(f.adversario),
+            placar: f.placar, penaltis: f.penaltis, resultado: f.resultado }))
+            .sort((a, b) => b.apito.localeCompare(a.apito));
+          for (const f of encerrados) jogos.delete(f.id);
+
+          const dados = {
+            clube: time(c.clube), divisao: div.nome,
+            tabela: div.linhas.map(l => ({ pos: l.pos, ...time(l.clube), p: l.p, j: l.j, v: l.v, e: l.e, d: l.d,
+              gp: l.gp, gc: l.gc, sg: l.sg, zona: l.zona })).sort((a, b) => a.pos - b.pos),
+            resultados: encerrados.slice(0, 5),
+            proximos: [...jogos.values()].sort((a, b) => a.apito.localeCompare(b.apito)).slice(0, 6)
+          };
+          let antigo = {};
+          try { antigo = JSON.parse(fs.readFileSync('dados.json', 'utf8')); } catch {}
+          const { atualizadoEm, ...resto } = antigo;
+          if (JSON.stringify(resto) === JSON.stringify(dados)) console.log('Sem novidades');
+          else {
+            fs.writeFileSync('dados.json', JSON.stringify({ atualizadoEm: new Date().toISOString(), ...dados }, null, 1));
+            console.log('dados.json atualizado');
+          }
+          JS
+          node /tmp/buscar.mjs
+      - name: Salvar
+        run: |
+          git add dados.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualiza dados do ManaFoot"
+          git pull --rebase
+          git push
