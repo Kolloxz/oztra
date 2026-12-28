@@ -1,0 +1,87 @@
+# Coloque em: .github/workflows/manafoot-diagnostico.yml
+name: Diagnóstico ManaFoot
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  capturar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar o navegador
+        run: |
+          npm install playwright@1.55.0
+          npx playwright install --with-deps chromium
+      - name: Capturar requisições
+        run: |
+          cat > diag.mjs <<'JS'
+          import { chromium } from 'playwright';
+          import fs from 'node:fs';
+
+          const limpar = s => String(s)
+            .replace(/eyJ[\w-]+\.[\w-]+\.[\w-]+/g, '[JWT]')
+            .replace(/((?:api_?key|token|key|secret)["']?\s*[=:]\s*["']?)[\w.-]{12,}/gi, '$1[OCULTO]');
+          const sensivel = u => /auth|login|session|token|identitytoolkit/i.test(u);
+          const saida = [];
+          const log = o => saida.push(o);
+
+          const navegador = await chromium.launch();
+          async function visitar(nome, url, cliques = []) {
+            const pagina = await navegador.newPage({ locale: 'pt-BR' });
+            const pendentes = [];
+            pagina.on('response', r => pendentes.push((async () => {
+              const tipo = r.request().resourceType();
+              const u = r.url();
+              const item = { site: nome, tipo, metodo: r.request().method(), status: r.status(), url: limpar(u) };
+              try {
+                if (['fetch', 'xhr'].includes(tipo) && !sensivel(u)) {
+                  item.cors = r.headers()['access-control-allow-origin'] || null;
+                  item.corpo = limpar((await r.text()).slice(0, 20000));
+                } else if (tipo === 'script') {
+                  const js = await r.text();
+                  const achados = js.match(/["'`](?:https?:\/\/|wss:\/\/|\/api\/|\/rest\/)[^"'`\s]{2,150}["'`]/g) || [];
+                  item.enderecos = [...new Set(achados)].slice(0, 150).map(limpar);
+                }
+              } catch (e) { item.erro = e.message; }
+              log(item);
+            })()));
+            pagina.on('websocket', ws => {
+              log({ site: nome, tipo: 'websocket', url: limpar(ws.url()) });
+              let n = 0;
+              ws.on('framereceived', f => {
+                const t = String(f.payload);
+                if (n++ < 30 && !/token|auth/i.test(t)) log({ site: nome, tipo: 'ws-recebido', corpo: limpar(t.slice(0, 5000)) });
+              });
+            });
+            try {
+              await pagina.goto(url, { waitUntil: 'load', timeout: 45000 });
+              await pagina.waitForTimeout(8000);
+              for (const texto of ['', ...cliques]) {
+                if (texto) {
+                  await pagina.getByText(texto, { exact: true }).first().click({ timeout: 5000 }).catch(() => {});
+                  await pagina.waitForTimeout(5000);
+                }
+                log({ site: nome, tipo: 'texto-da-tela', aba: texto || 'inicial',
+                      corpo: limpar((await pagina.locator('body').innerText()).slice(0, 8000)) });
+              }
+            } catch (e) { log({ site: nome, tipo: 'erro', corpo: e.message }); }
+            await Promise.allSettled(pendentes);
+            await pagina.close();
+          }
+
+          await visitar('manafoot', 'https://manafoot.com.br/#/perfil/1361');
+          await visitar('missioneiros', 'https://missioneiroscf.vercel.app/', ['Jogos']);
+          await navegador.close();
+          fs.writeFileSync('diagnostico.json', JSON.stringify(saida, null, 1));
+          console.log('Itens capturados:', saida.length);
+          JS
+          node diag.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico-manafoot
+          path: diagnostico.json
+          retention-days: 3
