@@ -1,0 +1,506 @@
+{
+ "atualizadoEm": "2026-12-28T22:50:31.830Z",
+ "clube": {
+  "id": 1361,
+  "nome": "Oztra",
+  "sigla": "OZT",
+  "escudo": "/api/escudos/1361-mxdhx3zycb524e.webp"
+ },
+ "divisao": "Série F5",
+ "tabela": [
+  {
+   "pos": 1,
+   "id": 1353,
+   "nome": "Dracena FC",
+   "sigla": "DRA",
+   "escudo": null,
+   "p": 49,
+   "j": 21,
+   "v": 14,
+   "e": 7,
+   "d": 0,
+   "gp": 67,
+   "gc": 13,
+   "sg": 54,
+   "zona": "playoff"
+  },
+  {
+   "pos": 2,
+   "id": 1363,
+   "nome": "Cabalion Fc",
+   "sigla": "CBL",
+   "escudo": "/api/escudos/1363-mxmfihcj7196df.webp",
+   "p": 46,
+   "j": 21,
+   "v": 14,
+   "e": 4,
+   "d": 3,
+   "gp": 64,
+   "gc": 10,
+   "sg": 54,
+   "zona": "playoff"
+  },
+  {
+   "pos": 3,
+   "id": 1361,
+   "nome": "Oztra",
+   "sigla": "OZT",
+   "escudo": "/api/escudos/1361-mxdhx3zycb524e.webp",
+   "p": 42,
+   "j": 21,
+   "v": 13,
+   "e": 3,
+   "d": 5,
+   "gp": 64,
+   "gc": 29,
+   "sg": 35,
+   "zona": "playoff"
+  },
+  {
+   "pos": 4,
+   "id": 1355,
+   "nome": "Remanescente",
+   "sigla": "REM",
+   "escudo": "/api/escudos/1355-my0b6umv59be7e.webp",
+   "p": 41,
+   "j": 21,
+   "v": 13,
+   "e": 2,
+   "d": 6,
+   "gp": 53,
+   "gc": 20,
+   "sg": 33,
+   "zona": "playoff"
+  },
+  {
+   "pos": 5,
+   "id": 1358,
+   "nome": "Carvoeiros Da Alfandega",
+   "sigla": "CDA",
+   "escudo": null,
+   "p": 39,
+   "j": 21,
+   "v": 12,
+   "e": 3,
+   "d": 6,
+   "gp": 43,
+   "gc": 23,
+   "sg": 20,
+   "zona": ""
+  },
+  {
+   "pos": 6,
+   "id": 1365,
+   "nome": "Nautico Falange",
+   "sigla": "NAU",
+   "escudo": null,
+   "p": 38,
+   "j": 21,
+   "v": 11,
+   "e": 5,
+   "d": 5,
+   "gp": 47,
+   "gc": 27,
+   "sg": 20,
+   "zona": ""
+  },
+  {
+   "pos": 7,
+   "id": 1367,
+   "nome": "Debo$h F.C",
+   "sigla": "DBS",
+   "escudo": null,
+   "p": 33,
+   "j": 21,
+   "v": 10,
+   "e": 3,
+   "d": 8,
+   "gp": 25,
+   "gc": 17,
+   "sg": 8,
+   "zona": ""
+  },
+  {
+   "pos": 8,
+   "id": 1357,
+   "nome": "Leiteiros FC",
+   "sigla": "LEI",
+   "escudo": null,
+   "p": 33,
+   "j": 21,
+   "v": 10,
+   "e": 3,
+   "d": 8,
+   "gp": 30,
+   "gc": 32,
+   "sg": -2,
+   "zona": ""
+  },
+  {
+   "pos": 9,
+   "id": 1351,
+   "nome": "Atr Club",
+   "sigla": "ATR",
+   "escudo": null,
+   "p": 32,
+   "j": 21,
+   "v": 10,
+   "e": 2,
+   "d": 9,
+   "gp": 23,
+   "gc": 38,
+   "sg": -15,
+   "zona": ""
+  },
+  {
+   "pos": 10,
+   "id": 1369,
+   "nome": "Yunost Soyuz FC",
+   "sigla": "YSF",
+   "escudo": null,
+   "p": 30,
+   "j": 21,
+   "v": 9,
+   "e": 3,
+   "d": 9,
+   "gp": 18,
+   "gc": 39,
+   "sg": -21,
+   "zona": ""
+  },
+  {
+   "pos": 11,
+   "id": 1352,
+   "nome": "SPEK FC",
+   "sigla": "SPK",
+   "escudo": null,
+   "p": 29,
+   "j": 21,
+   "v": 9,
+   "e": 2,
+   "d": 10,
+   "gp": 32,
+   "gc": 36,
+   "sg": -4,
+   "zona": ""
+  },
+  {
+   "pos": 12,
+   "id": 1364,
+   "nome": "Macapá FC",
+   "sigla": "MCP",
+   "escudo": null,
+   "p": 25,
+   "j": 21,
+   "v": 6,
+   "e": 7,
+   "d": 8,
+   "gp": 18,
+   "gc": 28,
+   "sg": -10,
+   "zona": ""
+  },
+  {
+   "pos": 13,
+   "id": 1359,
+   "nome": "Brazucas FC",
+   "sigla": "BRA",
+   "escudo": null,
+   "p": 23,
+   "j": 21,
+   "v": 6,
+   "e": 5,
+   "d": 10,
+   "gp": 25,
+   "gc": 39,
+   "sg": -14,
+   "zona": ""
+  },
+  {
+   "pos": 14,
+   "id": 1356,
+   "nome": "Juseiros do Pará",
+   "sigla": "JDP",
+   "escudo": null,
+   "p": 22,
+   "j": 21,
+   "v": 5,
+   "e": 7,
+   "d": 9,
+   "gp": 12,
+   "gc": 27,
+   "sg": -15,
+   "zona": ""
+  },
+  {
+   "pos": 15,
+   "id": 1366,
+   "nome": "Náutico Futebol Clube",
+   "sigla": "NFC",
+   "escudo": null,
+   "p": 22,
+   "j": 21,
+   "v": 5,
+   "e": 7,
+   "d": 9,
+   "gp": 10,
+   "gc": 29,
+   "sg": -19,
+   "zona": ""
+  },
+  {
+   "pos": 16,
+   "id": 1360,
+   "nome": "Larpers",
+   "sigla": "LAR",
+   "escudo": null,
+   "p": 20,
+   "j": 21,
+   "v": 5,
+   "e": 5,
+   "d": 11,
+   "gp": 16,
+   "gc": 37,
+   "sg": -21,
+   "zona": ""
+  },
+  {
+   "pos": 17,
+   "id": 1354,
+   "nome": "Cadona FC",
+   "sigla": "CDN",
+   "escudo": "/api/escudos/1354-mxdvcrak29c8ab.webp",
+   "p": 19,
+   "j": 21,
+   "v": 5,
+   "e": 4,
+   "d": 12,
+   "gp": 19,
+   "gc": 43,
+   "sg": -24,
+   "zona": "cai"
+  },
+  {
+   "pos": 18,
+   "id": 1368,
+   "nome": "Timbativel",
+   "sigla": "CNC",
+   "escudo": null,
+   "p": 16,
+   "j": 21,
+   "v": 4,
+   "e": 4,
+   "d": 13,
+   "gp": 14,
+   "gc": 36,
+   "sg": -22,
+   "zona": "cai"
+  },
+  {
+   "pos": 19,
+   "id": 1362,
+   "nome": "ETR FC",
+   "sigla": "ETR",
+   "escudo": null,
+   "p": 14,
+   "j": 21,
+   "v": 3,
+   "e": 5,
+   "d": 13,
+   "gp": 13,
+   "gc": 45,
+   "sg": -32,
+   "zona": "cai"
+  },
+  {
+   "pos": 20,
+   "id": 963,
+   "nome": "Neo yokohama",
+   "sigla": "NYK",
+   "escudo": null,
+   "p": 13,
+   "j": 21,
+   "v": 2,
+   "e": 7,
+   "d": 12,
+   "gp": 13,
+   "gc": 38,
+   "sg": -25,
+   "zona": "cai"
+  }
+ ],
+ "resultados": [
+  {
+   "id": 37087,
+   "apito": "2026-12-27T23:25:00.000Z",
+   "competicao": "Série F5",
+   "detalhe": "Rodada 23",
+   "emCasa": true,
+   "neutro": false,
+   "adversario": {
+    "id": 1354,
+    "nome": "Cadona FC",
+    "sigla": "CDN",
+    "escudo": "/api/escudos/1354-mxdvcrak29c8ab.webp"
+   },
+   "placar": [
+    5,
+    0
+   ],
+   "penaltis": null,
+   "resultado": "V"
+  },
+  {
+   "id": 37078,
+   "apito": "2026-12-26T23:25:00.000Z",
+   "competicao": "Série F5",
+   "detalhe": "Rodada 22",
+   "emCasa": false,
+   "neutro": false,
+   "adversario": {
+    "id": 1356,
+    "nome": "Juseiros do Pará",
+    "sigla": "JDP",
+    "escudo": null
+   },
+   "placar": [
+    3,
+    0
+   ],
+   "penaltis": null,
+   "resultado": "V"
+  },
+  {
+   "id": 37069,
+   "apito": "2026-12-25T23:25:00.000Z",
+   "competicao": "Série F5",
+   "detalhe": "Rodada 21",
+   "emCasa": true,
+   "neutro": false,
+   "adversario": {
+    "id": 1358,
+    "nome": "Carvoeiros Da Alfandega",
+    "sigla": "CDA",
+    "escudo": null
+   },
+   "placar": [
+    7,
+    1
+   ],
+   "penaltis": null,
+   "resultado": "V"
+  },
+  {
+   "id": 37060,
+   "apito": "2026-12-24T23:25:00.000Z",
+   "competicao": "Série F5",
+   "detalhe": "Rodada 20",
+   "emCasa": false,
+   "neutro": false,
+   "adversario": {
+    "id": 1360,
+    "nome": "Larpers",
+    "sigla": "LAR",
+    "escudo": null
+   },
+   "placar": [
+    3,
+    1
+   ],
+   "penaltis": null,
+   "resultado": "V"
+  },
+  {
+   "id": 37050,
+   "apito": "2026-12-23T23:00:00.000Z",
+   "competicao": "Série F5",
+   "detalhe": "Rodada 19",
+   "emCasa": false,
+   "neutro": false,
+   "adversario": {
+    "id": 1362,
+    "nome": "ETR FC",
+    "sigla": "ETR",
+    "escudo": null
+   },
+   "placar": [
+    8,
+    1
+   ],
+   "penaltis": null,
+   "resultado": "V"
+  }
+ ],
+ "proximos": [
+  {
+   "id": 37096,
+   "apito": "2026-12-28T23:25:00.000Z",
+   "competicao": "Série F5",
+   "detalhe": "Rodada 24",
+   "emCasa": false,
+   "neutro": false,
+   "adversario": {
+    "id": 1352,
+    "nome": "SPEK FC",
+    "sigla": "SPK",
+    "escudo": null
+   }
+  },
+  {
+   "id": 37105,
+   "apito": "2026-12-29T23:25:00.000Z",
+   "competicao": "Série F5",
+   "detalhe": "Rodada 25",
+   "emCasa": true,
+   "neutro": false,
+   "adversario": {
+    "id": 1368,
+    "nome": "Timbativel",
+    "sigla": "CNC",
+    "escudo": null
+   }
+  },
+  {
+   "id": 37114,
+   "apito": "2026-12-30T23:25:00.000Z",
+   "competicao": "Série F5",
+   "detalhe": "Rodada 26",
+   "emCasa": false,
+   "neutro": false,
+   "adversario": {
+    "id": 1367,
+    "nome": "Debo$h F.C",
+    "sigla": "DBS",
+    "escudo": null
+   }
+  },
+  {
+   "id": 37123,
+   "apito": "2026-12-31T23:25:00.000Z",
+   "competicao": "Série F5",
+   "detalhe": "Rodada 27",
+   "emCasa": true,
+   "neutro": false,
+   "adversario": {
+    "id": 1365,
+    "nome": "Nautico Falange",
+    "sigla": "NAU",
+    "escudo": null
+   }
+  },
+  {
+   "id": 37132,
+   "apito": "2027-01-01T23:25:00.000Z",
+   "competicao": "Série F5",
+   "detalhe": "Rodada 28",
+   "emCasa": false,
+   "neutro": false,
+   "adversario": {
+    "id": 1363,
+    "nome": "Cabalion Fc",
+    "sigla": "CBL",
+    "escudo": "/api/escudos/1363-mxmfihcj7196df.webp"
+   }
+  }
+ ]
+}
