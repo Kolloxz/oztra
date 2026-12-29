@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-29T04:30:26.790Z",
+ "atualizadoEm": "2026-12-29T21:14:14.223Z",
  "clube": {
   "id": 1361,
   "nome": "Oztra",
@@ -439,6 +439,29 @@
  ],
  "resultados": [
   {
+   "id": 8423,
+   "apito": "2026-12-29T20:00:00.000Z",
+   "competicao": "Copa ManaFoot",
+   "detalhe": "Primeira fase",
+   "emCasa": false,
+   "neutro": false,
+   "adversario": {
+    "id": 706,
+    "nome": "ENCAPOCLADOS FC",
+    "sigla": "ENC",
+    "escudo": null,
+    "cor": "#5ba3dc",
+    "cor2": "#111111",
+    "desenho": null
+   },
+   "placar": [
+    4,
+    0
+   ],
+   "penaltis": null,
+   "resultado": "V"
+  },
+  {
    "id": 37096,
    "apito": "2026-12-28T23:25:00.000Z",
    "competicao": "Série F5",
@@ -544,49 +567,9 @@
    ],
    "penaltis": null,
    "resultado": "V"
-  },
-  {
-   "id": 37060,
-   "apito": "2026-12-24T23:25:00.000Z",
-   "competicao": "Série F5",
-   "detalhe": "Rodada 20",
-   "emCasa": false,
-   "neutro": false,
-   "adversario": {
-    "id": 1360,
-    "nome": "Larpers",
-    "sigla": "LAR",
-    "escudo": null,
-    "cor": "#c51bb4",
-    "cor2": "#ffffff",
-    "desenho": null
-   },
-   "placar": [
-    3,
-    1
-   ],
-   "penaltis": null,
-   "resultado": "V"
   }
  ],
  "proximos": [
-  {
-   "id": 8423,
-   "apito": "2026-12-29T20:00:00.000Z",
-   "competicao": "Copa ManaFoot",
-   "detalhe": "Primeira fase",
-   "emCasa": false,
-   "neutro": false,
-   "adversario": {
-    "id": 706,
-    "nome": "ENCAPOCLADOS FC",
-    "sigla": "ENC",
-    "escudo": null,
-    "cor": "#5ba3dc",
-    "cor2": "#111111",
-    "desenho": null
-   }
-  },
   {
    "id": 37105,
    "apito": "2026-12-29T23:25:00.000Z",
