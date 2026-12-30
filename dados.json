@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-30T01:53:32.678Z",
+ "atualizadoEm": "2026-12-30T23:39:16.169Z",
  "clube": {
   "id": 1361,
   "nome": "Oztra",
@@ -668,6 +668,38 @@
     "cor": "#0f6b3a",
     "cor2": "#f0c23a",
     "desenho": null
+   }
+  },
+  {
+   "id": 37163,
+   "apito": "2027-01-04T23:25:00.000Z",
+   "competicao": "Série F5",
+   "detalhe": "Rodada 31",
+   "emCasa": false,
+   "neutro": false,
+   "adversario": {
+    "id": 1357,
+    "nome": "Leiteiros FC",
+    "sigla": "LEI",
+    "escudo": null,
+    "cor": "#ffffff",
+    "cor2": "#c8102e",
+    "desenho": {
+     "cor1": "#ffffff",
+     "cor2": "#c8102e",
+     "faixa": "",
+     "forma": "hexagono",
+     "texto": "LEI",
+     "padrao": "liso",
+     "mascote": "estrela",
+     "contorno": "#0b0f0d",
+     "corFaixa": "#0b0f0d",
+     "corTexto": "#111111",
+     "estrelas": 0,
+     "corMascote": "#c8102e",
+     "tamanhoTexto": 1,
+     "corTextoFaixa": "#ffffff"
+    }
    }
   }
  ]
