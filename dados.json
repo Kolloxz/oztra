@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-31T03:14:30.187Z",
+ "atualizadoEm": "2026-12-31T21:52:32.888Z",
  "clube": {
   "id": 1361,
   "nome": "Oztra",
@@ -439,6 +439,29 @@
  ],
  "resultados": [
   {
+   "id": 10458,
+   "apito": "2026-12-31T20:00:00.000Z",
+   "competicao": "Copa ManaFoot",
+   "detalhe": "Segunda fase",
+   "emCasa": false,
+   "neutro": false,
+   "adversario": {
+    "id": 236,
+    "nome": "Phoenix Club",
+    "sigla": "PHC",
+    "escudo": "/api/escudos/236-my9h88hk63085e.webp",
+    "cor": "#0f6b3a",
+    "cor2": "#ffffff",
+    "desenho": null
+   },
+   "placar": [
+    0,
+    3
+   ],
+   "penaltis": null,
+   "resultado": "D"
+  },
+  {
    "id": 37114,
    "apito": "2026-12-30T23:25:00.000Z",
    "competicao": "Série F5",
@@ -544,64 +567,9 @@
    ],
    "penaltis": null,
    "resultado": "V"
-  },
-  {
-   "id": 37087,
-   "apito": "2026-12-27T23:25:00.000Z",
-   "competicao": "Série F5",
-   "detalhe": "Rodada 23",
-   "emCasa": true,
-   "neutro": false,
-   "adversario": {
-    "id": 1354,
-    "nome": "Cadona FC",
-    "sigla": "CDN",
-    "escudo": "/api/escudos/1354-mxdvcrak29c8ab.webp",
-    "cor": "#111111",
-    "cor2": "#0033ff",
-    "desenho": {
-     "cor1": "#111111",
-     "cor2": "#0033ff",
-     "faixa": "FBPA",
-     "forma": "distintivo",
-     "texto": "CDN",
-     "padrao": "faixa",
-     "mascote": "nenhum",
-     "contorno": "#111111",
-     "corFaixa": "#0b0f0d",
-     "corTexto": "#ffffff",
-     "estrelas": 0,
-     "corMascote": "#0033ff",
-     "tamanhoTexto": 0.85,
-     "corTextoFaixa": "#ffffff"
-    }
-   },
-   "placar": [
-    5,
-    0
-   ],
-   "penaltis": null,
-   "resultado": "V"
   }
  ],
  "proximos": [
-  {
-   "id": 10458,
-   "apito": "2026-12-31T20:00:00.000Z",
-   "competicao": "Copa ManaFoot",
-   "detalhe": "Segunda fase",
-   "emCasa": false,
-   "neutro": false,
-   "adversario": {
-    "id": 236,
-    "nome": "Phoenix Club",
-    "sigla": "PHC",
-    "escudo": "/api/escudos/236-my9h88hk63085e.webp",
-    "cor": "#0f6b3a",
-    "cor2": "#ffffff",
-    "desenho": null
-   }
-  },
   {
    "id": 37123,
    "apito": "2026-12-31T23:25:00.000Z",
